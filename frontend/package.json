@@ -39,14 +39,14 @@
     "zone.js": "~0.15.1"
   },
   "devDependencies": {
-    "@angular/build": "^20.3.39",
-    "@angular/cli": "^20.3.39",
+    "@angular/build": "^22.3.1",
+    "@angular/cli": "^22.3.1",
     "@angular/compiler-cli": "^20.3.33",
     "@angular/language-service": "^20.3.33",
     "@types/jasmine": "~5.1.0",
     "@types/node": "^22.20.5",
     "angular-build-info": "^2.0.1",
-    "angular-eslint": "^20.7.0",
+    "angular-eslint": "^22.8.0",
     "eslint": "^9.39.5",
     "jasmine-core": "~5.13.0",
     "karma": "~6.4.4",
